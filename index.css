@@ -1,0 +1,73 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #69e0f0;
+background: linear-gradient(142deg, rgba(105, 224, 240, 1) 22%, rgba(125, 2, 196, 1) 55%);
+}
+
+table{
+    padding: 5px;
+    background-color: white;
+    width: 70%;
+    height: 70%;
+}
+
+input{
+    border: none;
+    outline: none;
+    border-bottom:solid 1px black ;
+    width: 80%;
+    margin-left: 0%;
+    
+}
+
+
+.a{
+    margin-left: 10%;
+}
+
+.message{
+    margin-left: 5%;
+    width: 90%;
+}
+h1{
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    
+}
+.c{
+        position: relative;
+            background: linear-gradient(142deg, rgba(125, 2, 196, 1) 0%, rgba(240, 105, 224, 1) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+}
+
+.r{
+    position: relative;
+            background: linear-gradient(142deg, rgba(125, 2, 196, 1) 22%, rgba(105, 224, 240, 1) 55%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+}
+
+
+.button{
+    background: #69e0f0;
+background: linear-gradient(142deg, rgba(105, 224, 240, 1) 0%, rgba(125, 2, 196, 1) 55%);
+    width: 150px;
+    height: 35px;
+    margin-left: 5%;
+    font-style: normal;
+    color: white;
+    border: 0;
+}
+
+label{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
